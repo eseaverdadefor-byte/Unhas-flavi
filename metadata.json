@@ -1,0 +1,7 @@
+{
+  "name": "Unhas de Flavi",
+  "description": "Aplicativo elegante para agendamento de manicure e pedicure com sistema de precificação inteligente e sugestões de design por IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
